@@ -1,0 +1,12 @@
+---
+title: "PrismBio Report"
+output: html_document
+params:
+  plot_object: NULL
+---
+
+## Plot
+
+```{r}
+print(params$plot_object)
+

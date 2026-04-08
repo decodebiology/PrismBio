@@ -1,0 +1,27 @@
+Package: PrismBio
+Type: Package
+Title: Prism-like Statistical and Bioinformatics Platform
+Version: 0.1.0
+Authors@R: person("Your","Name", email="your@email.com", role=c("aut","cre"))
+Description: Shiny-based platform for statistical analysis, visualization,
+    publication figure generation, and omics exploration.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Imports:
+    shiny,
+    ggplot2,
+    dplyr,
+    plotly,
+    DT,
+    bslib,
+    ggpubr,
+    patchwork,
+    cowplot,
+    ragg
+Suggests:
+    knitr,
+    rmarkdown,
+    testthat
+VignetteBuilder: knitr
+Roxygen: list(markdown = TRUE)
